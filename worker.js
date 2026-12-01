@@ -85,7 +85,7 @@ function renderRecipeHtml(title, items, currentUrl) {
 }
 
 function renderAppHtml() {
-  return `<!DOCTYPE html>
+  return String.raw`<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -261,6 +261,8 @@ function renderAppHtml() {
         }).catch(function() {
           statusEl.textContent = 'Pega manualmente manteniendo pulsado en el cuadro.';
         });
+      } else {
+        statusEl.textContent = 'Pega manualmente manteniendo pulsado en el cuadro.';
       }
     });
 
@@ -299,6 +301,8 @@ function renderAppHtml() {
         statusEl.textContent = 'Enlace de Bring! copiado (puedes enviárselo a Sandra por WhatsApp).';
       });
     });
+
+    renderPreview();
   </script>
 </body>
 </html>`;
